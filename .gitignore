@@ -1,0 +1,18 @@
+# Dataset
+data/
+*.csv
+*.xlsx
+
+# Saved models (recommended to ignore)
+saved_model/
+*.pkl
+*.joblib
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+
+# Env files
+.env
+venv/
